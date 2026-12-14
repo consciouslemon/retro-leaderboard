@@ -10,6 +10,16 @@
     "videoUrl": "https://youtu.be/iFomKlTxAwI"
   },
   {
+    "title": "Pokémon Red and Blue",
+    "platform": ["Game Boy"],
+    "score": "7.7",
+    "accessibilityScore": 5.0,
+    "gameplayScore": 8.8,
+    "evergreenScore": 9.3,
+    "boxArt": "boxart/Pokemon - Blue Version.png",
+    "videoUrl": "https://youtube.com"
+  },
+  {
     "title": "Super Mario Sunshine",
     "platform": ["Gamecube"],
     "score": "6.9",
